@@ -4,34 +4,44 @@ Live Website: https://luciferjan.github.io/alankarjan-portfolio/
 ---
 
 ## About Me
-Final year B.Sc. Computer Science student based in Mumbai.
+Data Science & AI Enthusiast | Developer | Technology Explorer, based in Mumbai.
+
+M.Sc. Data Science and Artificial Intelligence (2026 – Present) at SVKM's Mithibai College / Chauhan Institute of Science and Amrutben Jivanlal College of Commerce and Economics. B.Sc. Computer Science (completed) from SIES College of Arts, Science and Commerce.
 
 Focused on:
-- Web Development
-- IoT & AIoT Systems
+- Artificial Intelligence & Machine Learning
+- Python Development
 - Computer Vision
-- Creative Design
+- Cloud Computing
+- IoT & AIoT Systems
 
 ---
 
 ## Tech Stack
-- HTML, CSS, JavaScript
-- React.js
+- HTML, CSS, JavaScript (single-file site)
+- GSAP + ScrollTrigger animations
 
 ---
 
 ## Featured Projects
 
-### 1. Trackivore
-Full-stack health tracking web app  
-Tech: PHP, MySQL, JS  
+### 1. Attendance IQ
+Privacy-first attendance analytics platform  
+Tech: Python, Streamlit, Pandas, Plotly, PDFPlumber, ReportLab  
 
-### 2. Pool Bird Detection
-Real-time AI detection system  
-Tech: Python, YOLOv8, OpenCV  
+### 2. Real-Time Human and Bird Detection (YOLOv8)
+Real-time computer vision system  
+Tech: Python, YOLOv8, OpenCV, NumPy, Pandas  
 
-### 3. YOLOv8 → TFLite
-Edge AI model optimization  
+### 3. YOLOv8 TFLite INT8 Model Export
+Edge AI model optimisation  
+Tech: Python, YOLOv8, PyTorch, TensorFlow Lite  
+
+### 4. Trackivore
+Web-based health, fitness and nutrition tracker  
+Tech: PHP, MySQL, JavaScript, HTML, CSS  
+
+Also: DoNext, ERA Web Calendar  
 
 ---
 
